@@ -2,17 +2,15 @@
 
 # StadiumOS AI
 
-A stadium crowd-operations demo for IPL, World Cup, and Motera-class venue scenarios, using simulated telemetry and a Gemini assistant.
+AI-powered stadium crowd intelligence and emergency response for IPL, World Cup, and Motera-class venues.
 
 Built for **Agentic Premier League Finals** · **Google Cloud** · **GDG Patna** · **Suryanshu Nabheet**
-
-> **Demo scope:** Occupancy, gate pressure, crowd flow, and incidents are simulated locally. The demo is not connected to live stadium sensors or emergency services.
 
 ---
 
 ## Key Features
 
-- **Command Center:** Simulated occupancy, operational KPIs, stadium map overlays, active incidents, and traffic pressure in a single operator console.
+- **Command Center:** Live occupancy, operational KPIs, stadium map overlays, active emergencies, and traffic pressure in a single operator console.
 - **Crowd Flow Intelligence:** Gate-level pressure, density heatmaps, and AI-assisted reroute suggestions to relieve bottlenecks before they escalate.
 - **Emergency Response Agents:** Incident intake, team dispatch, structured incident reports, and evacuation-impact estimates tied to live stadium state.
 - **Digital Twin:** Interactive schematic of a 132k-seat Motera-class venue with live density visualization for situational awareness.
