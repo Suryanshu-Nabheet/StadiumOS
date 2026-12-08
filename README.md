@@ -1,6 +1,6 @@
 ![Agentic Premier League Finals — Google Cloud · GDG Patna](public/Banner.png)
 
-# StadiumOS AI
+# StadiumOS
 
 AI-powered stadium crowd intelligence and emergency response for IPL, World Cup, and Motera-class venues.
 
